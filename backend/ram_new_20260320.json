@@ -29,26 +29,26 @@
     "DDR5-4800": [
       {
         "product": "삼성전자 DDR5-4800 8GB",
-        "price": 201000,
-        "price_formatted": "201,000원",
+        "price": 170000,
+        "price_formatted": "170,000원",
         "source": "다나와",
-        "source_title": "삼성전자 ddr5-4800 8gb",
+        "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
         "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+8gb"
       },
       {
         "product": "삼성전자 DDR5-4800 16GB",
-        "price": 22578,
-        "price_formatted": "22,578원",
+        "price": 324550,
+        "price_formatted": "324,550원",
         "source": "다나와",
-        "source_title": "삼성전자 ddr5-4800 16gb",
+        "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
         "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+16gb"
       },
       {
         "product": "삼성전자 DDR5-4800 32GB",
-        "price": 21262,
-        "price_formatted": "21,262원",
+        "price": 603060,
+        "price_formatted": "603,060원",
         "source": "다나와",
-        "source_title": "삼성전자 ddr5-4800 32gb",
+        "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
         "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+32gb"
       }
     ]
@@ -35466,6 +35466,60 @@
           "price_formatted": "21,262원",
           "source": "다나와",
           "source_title": "삼성전자 ddr5-4800 32gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+32gb"
+        }
+      ]
+    },
+    "2026-11-30 10:00": {
+      "DDR5-5600": [
+        {
+          "product": "삼성전자 DDR5-5600 8GB",
+          "price": 22996,
+          "price_formatted": "22,996원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 8gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+8gb"
+        },
+        {
+          "product": "삼성전자 DDR5-5600 16GB",
+          "price": 22374,
+          "price_formatted": "22,374원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 16gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+16gb"
+        },
+        {
+          "product": "삼성전자 DDR5-5600 32GB",
+          "price": 24592,
+          "price_formatted": "24,592원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 32gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+32gb"
+        }
+      ],
+      "DDR5-4800": [
+        {
+          "product": "삼성전자 DDR5-4800 8GB",
+          "price": 170000,
+          "price_formatted": "170,000원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+8gb"
+        },
+        {
+          "product": "삼성전자 DDR5-4800 16GB",
+          "price": 324550,
+          "price_formatted": "324,550원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+16gb"
+        },
+        {
+          "product": "삼성전자 DDR5-4800 32GB",
+          "price": 603060,
+          "price_formatted": "603,060원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
           "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+32gb"
         }
       ]
