@@ -2,7 +2,7 @@
   "products": {
     "DDR5 (데스크탑)": {
       "product_name": "삼성 DDR5 PC5-44800",
-      "source_title": "[삼성전자] 삼성 DDR5 PC5-44800\nDDR5 / 16GB / 5600MHz (PC5-44800) / 1개 / 방열판 무\n\n토스페이\n용산점 현장구매 가능 상품\n가산점 현장구매 가능 상품\n\n비교\n\n390,500원\n4.9\n(30,569건)\n1시간픽업\n장바구니\n \n구매하기\n새창\n관심상품",
+      "source_title": "[삼성전자] 삼성 DDR5 PC5-44800\nDDR5 / 16GB / 5600MHz (PC5-44800) / 1개 / 방열판 무\n\n토스페이\n용산점 현장구매 가능 상품\n가산점 현장구매 가능 상품\n\n비교\n\n390,500원\n4.9\n(30,605건)\n1시간픽업\n장바구니\n \n구매하기\n새창\n관심상품",
       "options": [
         {
           "capacity": "8GB",
@@ -74877,7 +74877,53 @@
           "price_formatted": "2,321,900원"
         }
       ]
+    },
+    "2026-12-09 07:01": {
+      "DDR5 (데스크탑)": [
+        {
+          "capacity": "8GB",
+          "price": 197950,
+          "price_formatted": "197,950원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 390500,
+          "price_formatted": "390,500원"
+        },
+        {
+          "capacity": "24GB",
+          "price": 481500,
+          "price_formatted": "481,500원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 856000,
+          "price_formatted": "856,000원"
+        }
+      ],
+      "DDR5 ECC/REG (서버용)": [
+        {
+          "capacity": "64GB",
+          "price": 3959000,
+          "price_formatted": "3,959,000원"
+        },
+        {
+          "capacity": "128GB",
+          "price": 8988000,
+          "price_formatted": "8,988,000원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 1281860,
+          "price_formatted": "1,281,860원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 2321900,
+          "price_formatted": "2,321,900원"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-08 19:14"
+  "last_updated": "2026-12-09 07:01"
 }
