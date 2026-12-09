@@ -36279,6 +36279,60 @@
           "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+32gb"
         }
       ]
+    },
+    "2026-12-09 13:00": {
+      "DDR5-5600": [
+        {
+          "product": "삼성전자 DDR5-5600 8GB",
+          "price": 22720,
+          "price_formatted": "22,720원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 8gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+8gb"
+        },
+        {
+          "product": "삼성전자 DDR5-5600 16GB",
+          "price": 22374,
+          "price_formatted": "22,374원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 16gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+16gb"
+        },
+        {
+          "product": "삼성전자 DDR5-5600 32GB",
+          "price": 24591,
+          "price_formatted": "24,591원",
+          "source": "다나와",
+          "source_title": "삼성전자 ddr5-5600 32gb",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-5600+32gb"
+        }
+      ],
+      "DDR5-4800": [
+        {
+          "product": "삼성전자 DDR5-4800 8GB",
+          "price": 173720,
+          "price_formatted": "173,720원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+8gb"
+        },
+        {
+          "product": "삼성전자 DDR5-4800 16GB",
+          "price": 324220,
+          "price_formatted": "324,220원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+16gb"
+        },
+        {
+          "product": "삼성전자 DDR5-4800 32GB",
+          "price": 616970,
+          "price_formatted": "616,970원",
+          "source": "다나와",
+          "source_title": "삼성전자 DDR5-4800 병행수입 데스크탑용/DDR5/4800MHz (PC5-38400)/램개수: 1개/",
+          "link": "https://search.danawa.com/dsearch.php?query=삼성전자+ddr5-4800+32gb"
+        }
+      ]
     }
   }
 }
