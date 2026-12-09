@@ -32,23 +32,23 @@
       "options": [
         {
           "capacity": "64GB",
-          "price": 3959000,
-          "price_formatted": "3,959,000원"
+          "price": 3870000,
+          "price_formatted": "3,870,000원"
         },
         {
           "capacity": "128GB",
-          "price": 8988000,
-          "price_formatted": "8,988,000원"
+          "price": 9030000,
+          "price_formatted": "9,030,000원"
         },
         {
           "capacity": "16GB",
-          "price": 1281860,
-          "price_formatted": "1,281,860원"
+          "price": 1287900,
+          "price_formatted": "1,287,900원"
         },
         {
           "capacity": "32GB",
-          "price": 2321900,
-          "price_formatted": "2,321,900원"
+          "price": 2332800,
+          "price_formatted": "2,332,800원"
         }
       ]
     }
@@ -74923,7 +74923,53 @@
           "price_formatted": "2,321,900원"
         }
       ]
+    },
+    "2026-12-09 15:59": {
+      "DDR5 (데스크탑)": [
+        {
+          "capacity": "8GB",
+          "price": 197950,
+          "price_formatted": "197,950원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 390500,
+          "price_formatted": "390,500원"
+        },
+        {
+          "capacity": "24GB",
+          "price": 481500,
+          "price_formatted": "481,500원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 856000,
+          "price_formatted": "856,000원"
+        }
+      ],
+      "DDR5 ECC/REG (서버용)": [
+        {
+          "capacity": "64GB",
+          "price": 3870000,
+          "price_formatted": "3,870,000원"
+        },
+        {
+          "capacity": "128GB",
+          "price": 9030000,
+          "price_formatted": "9,030,000원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 1287900,
+          "price_formatted": "1,287,900원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 2332800,
+          "price_formatted": "2,332,800원"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-09 07:01"
+  "last_updated": "2026-12-09 15:59"
 }
