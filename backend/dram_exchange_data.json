@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-10 11:14",
+  "last_updated": "2026-12-11 07:55",
   "current_data": {
     "DDR5": [
       {
         "product": "DDR5 16Gb (2Gx8) 4800/5600",
-        "daily_high": 70.0,
-        "daily_low": 39.0,
-        "session_high": 70.0,
-        "session_low": 39.0,
-        "session_average": 55.833,
-        "session_change": "-0.60 %"
+        "daily_high": 68.0,
+        "daily_low": 38.0,
+        "session_high": 68.0,
+        "session_low": 38.0,
+        "session_average": 54.833,
+        "session_change": "-1.79 %"
       },
       {
         "product": "DDR5 16Gb (2Gx8) eTT",
         "daily_high": 32.0,
-        "daily_low": 30.5,
+        "daily_low": 30.3,
         "session_high": 32.0,
-        "session_low": 30.5,
-        "session_average": 30.75,
+        "session_low": 30.3,
+        "session_average": 30.7,
         "session_change": "-0.16 %"
       },
       {
@@ -69,39 +69,39 @@
     "DDR4": [
       {
         "product": "DDR4 16Gb (2Gx8) 3200",
-        "daily_high": 102.0,
-        "daily_low": 40.5,
-        "session_high": 102.0,
-        "session_low": 40.5,
-        "session_average": 71.625,
-        "session_change": "-0.69 %"
+        "daily_high": 100.0,
+        "daily_low": 40.0,
+        "session_high": 100.0,
+        "session_low": 40.0,
+        "session_average": 70.625,
+        "session_change": "-1.40 %"
       },
       {
         "product": "DDR4 16Gb (2Gx8) eTT",
-        "daily_high": 11.8,
-        "daily_low": 10.2,
-        "session_high": 11.8,
-        "session_low": 10.2,
-        "session_average": 11.263,
-        "session_change": "-0.99 %"
+        "daily_high": 11.5,
+        "daily_low": 10.0,
+        "session_high": 11.5,
+        "session_low": 10.0,
+        "session_average": 11.15,
+        "session_change": "-1.00 %"
       },
       {
         "product": "DDR4 8Gb (1Gx8) 3200",
-        "daily_high": 72.0,
+        "daily_high": 70.0,
         "daily_low": 24.0,
-        "session_high": 72.0,
+        "session_high": 70.0,
         "session_low": 24.0,
-        "session_average": 40.607,
-        "session_change": "-0.22 %"
+        "session_average": 40.321,
+        "session_change": "-0.70 %"
       },
       {
         "product": "DDR4 8Gb (1Gx8) eTT",
         "daily_high": 5.0,
-        "daily_low": 4.6,
+        "daily_low": 4.5,
         "session_high": 5.0,
-        "session_low": 4.6,
-        "session_average": 4.882,
-        "session_change": "-1.17 %"
+        "session_low": 4.5,
+        "session_average": 4.82,
+        "session_change": "-1.27 %"
       },
       {
         "product": "DDR4 UDIMM 16GB 3200",
@@ -164251,6 +164251,185 @@
           "session_low": 4.6,
           "session_average": 4.882,
           "session_change": "-1.17 %"
+        },
+        {
+          "product": "DDR4 UDIMM 16GB 3200",
+          "daily_high": 182.0,
+          "daily_low": 153.0,
+          "session_high": 182.0,
+          "session_low": 153.0,
+          "session_average": 162.663,
+          "session_change": "-0.24 %"
+        },
+        {
+          "product": "DDR4 16GB SO-DIMM",
+          "daily_high": 335.0,
+          "daily_low": 275.0,
+          "session_high": 310.0,
+          "session_low": 12.73,
+          "session_average": 7.84,
+          "session_change": ""
+        },
+        {
+          "product": "DDR4 8GB SO-DIMM",
+          "daily_high": 175.0,
+          "daily_low": 160.0,
+          "session_high": 170.0,
+          "session_low": 14.87,
+          "session_average": 21.21,
+          "session_change": ""
+        },
+        {
+          "product": "DDR4 16Gb 2Gx8",
+          "daily_high": 62.0,
+          "daily_low": 51.0,
+          "session_high": 54.0,
+          "session_low": 3.85,
+          "session_average": 4.08,
+          "session_change": ""
+        },
+        {
+          "product": "DDR4 8Gb 1Gx8",
+          "daily_high": 36.0,
+          "daily_low": 25.0,
+          "session_high": 27.5,
+          "session_low": 5.77,
+          "session_average": 6.38,
+          "session_change": ""
+        },
+        {
+          "product": "DDR4 4Gb 256Mx16",
+          "daily_high": 17.0,
+          "daily_low": 14.0,
+          "session_high": 16.0,
+          "session_low": 3.23,
+          "session_average": 0.0,
+          "session_change": ""
+        }
+      ],
+      "DDR3": [
+        {
+          "product": "DDR3 4Gb 512Mx8 1600/1866",
+          "daily_high": 22.5,
+          "daily_low": 9.1,
+          "session_high": 22.5,
+          "session_low": 9.1,
+          "session_average": 13.765,
+          "session_change": "0.00 %"
+        },
+        {
+          "product": "DDR3 4Gb 256Mx16",
+          "daily_high": 16.5,
+          "daily_low": 14.0,
+          "session_high": 15.5,
+          "session_low": 1.97,
+          "session_average": 0.0,
+          "session_change": ""
+        }
+      ]
+    },
+    "2026-12-11 07:55": {
+      "DDR5": [
+        {
+          "product": "DDR5 16Gb (2Gx8) 4800/5600",
+          "daily_high": 68.0,
+          "daily_low": 38.0,
+          "session_high": 68.0,
+          "session_low": 38.0,
+          "session_average": 54.833,
+          "session_change": "-1.79 %"
+        },
+        {
+          "product": "DDR5 16Gb (2Gx8) eTT",
+          "daily_high": 32.0,
+          "daily_low": 30.3,
+          "session_high": 32.0,
+          "session_low": 30.3,
+          "session_average": 30.7,
+          "session_change": "-0.16 %"
+        },
+        {
+          "product": "DDR5 UDIMM 16GB 4800/5600",
+          "daily_high": 280.0,
+          "daily_low": 227.0,
+          "session_high": 280.0,
+          "session_low": 227.0,
+          "session_average": 244.0,
+          "session_change": "-0.14 %"
+        },
+        {
+          "product": "DDR5 RDIMM 32GB 4800/5600",
+          "daily_high": 1650.0,
+          "daily_low": 1480.0,
+          "session_high": 1650.0,
+          "session_low": 1480.0,
+          "session_average": 1565.0,
+          "session_change": "-4.86 %"
+        },
+        {
+          "product": "GDDR5 8Gb",
+          "daily_high": 17.5,
+          "daily_low": 10.3,
+          "session_high": 17.5,
+          "session_low": 10.3,
+          "session_average": 12.336,
+          "session_change": "0.00 %"
+        },
+        {
+          "product": "LPDDR5X 16GB",
+          "daily_high": 512.0,
+          "daily_low": 58.0,
+          "session_high": 0,
+          "session_low": 0,
+          "session_average": 0,
+          "session_change": "N/A"
+        },
+        {
+          "product": "DDR5 8GB SO-DIMM",
+          "daily_high": 175.0,
+          "daily_low": 160.0,
+          "session_high": 165.0,
+          "session_low": 24.06,
+          "session_average": 35.59,
+          "session_change": ""
+        }
+      ],
+      "DDR4": [
+        {
+          "product": "DDR4 16Gb (2Gx8) 3200",
+          "daily_high": 100.0,
+          "daily_low": 40.0,
+          "session_high": 100.0,
+          "session_low": 40.0,
+          "session_average": 70.625,
+          "session_change": "-1.40 %"
+        },
+        {
+          "product": "DDR4 16Gb (2Gx8) eTT",
+          "daily_high": 11.5,
+          "daily_low": 10.0,
+          "session_high": 11.5,
+          "session_low": 10.0,
+          "session_average": 11.15,
+          "session_change": "-1.00 %"
+        },
+        {
+          "product": "DDR4 8Gb (1Gx8) 3200",
+          "daily_high": 70.0,
+          "daily_low": 24.0,
+          "session_high": 70.0,
+          "session_low": 24.0,
+          "session_average": 40.321,
+          "session_change": "-0.70 %"
+        },
+        {
+          "product": "DDR4 8Gb (1Gx8) eTT",
+          "daily_high": 5.0,
+          "daily_low": 4.5,
+          "session_high": 5.0,
+          "session_low": 4.5,
+          "session_average": 4.82,
+          "session_change": "-1.27 %"
         },
         {
           "product": "DDR4 UDIMM 16GB 3200",
