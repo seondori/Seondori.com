@@ -75751,7 +75751,53 @@
           "price_formatted": "2,203,800원"
         }
       ]
+    },
+    "2026-12-19 14:37": {
+      "DDR5 (데스크탑)": [
+        {
+          "capacity": "8GB",
+          "price": 197950,
+          "price_formatted": "197,950원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 390500,
+          "price_formatted": "390,500원"
+        },
+        {
+          "capacity": "24GB",
+          "price": 481500,
+          "price_formatted": "481,500원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 856000,
+          "price_formatted": "856,000원"
+        }
+      ],
+      "DDR5 ECC/REG (서버용)": [
+        {
+          "capacity": "64GB",
+          "price": 3601300,
+          "price_formatted": "3,601,300원"
+        },
+        {
+          "capacity": "128GB",
+          "price": 8600000,
+          "price_formatted": "8,600,000원"
+        },
+        {
+          "capacity": "16GB",
+          "price": 1287900,
+          "price_formatted": "1,287,900원"
+        },
+        {
+          "capacity": "32GB",
+          "price": 2203800,
+          "price_formatted": "2,203,800원"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-19 09:15"
+  "last_updated": "2026-12-19 14:37"
 }
